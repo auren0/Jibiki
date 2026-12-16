@@ -1,0 +1,371 @@
+{
+  "@@locale": "en",
+  "readText": "Read text",
+  "searchByComponents": "Search by components",
+  "favorites": "Favorites",
+  "settings": "Settings",
+  "searching": "Searching…",
+  "noResults": "No results",
+  "noResultsHint": "Try kana, romaji or an English word",
+  "noResultsLevelHint": "Try another level or clear the filter",
+  "searchIdleTitle": "Search the dictionary",
+  "searchHint": "Kanji, kana, romaji, English",
+  "recent": "Recent",
+  "clearHistory": "Clear history",
+  "clear": "Clear",
+  "handwriting": "Handwriting",
+  "closeHandwriting": "Close handwriting",
+  "common": "common",
+  "copied": "Copied: {text}",
+  "@copied": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "word": "Word",
+  "entryNotFound": "Entry not found",
+  "writtenForms": "Written forms",
+  "readings": "Readings",
+  "meanings": "Meanings",
+  "examples": "Examples",
+  "kanji": "Kanji",
+  "copyWord": "Copy word",
+  "copyReading": "Copy reading",
+  "copyMeaning": "Copy meaning",
+  "kanjiNamed": "Kanji {kanji}",
+  "@kanjiNamed": {
+    "placeholders": {
+      "kanji": {
+        "type": "String"
+      }
+    }
+  },
+  "grade": "Grade {grade}",
+  "@grade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      }
+    }
+  },
+  "secondarySchool": "Secondary school",
+  "jinmeiyo": "Jinmeiyō (names)",
+  "kangxiRadical": "{radical}  (Kangxi radical {number})",
+  "@kangxiRadical": {
+    "placeholders": {
+      "radical": {
+        "type": "String"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "copyKanji": "Copy kanji",
+  "copyMeanings": "Copy meanings",
+  "copyReadings": "Copy readings",
+  "kanjiNotFound": "Kanji not found",
+  "onReading": "On",
+  "kunReading": "Kun",
+  "radical": "Radical",
+  "strokeOrder": "Stroke order",
+  "wordsWith": "Words with {kanji}",
+  "@wordsWith": {
+    "placeholders": {
+      "kanji": {
+        "type": "String"
+      }
+    }
+  },
+  "commonFirst": "Common first",
+  "noneFound": "None found",
+  "frequencyRank": "Frequency rank {rank}",
+  "@frequencyRank": {
+    "placeholders": {
+      "rank": {
+        "type": "String"
+      }
+    }
+  },
+  "noStrokeData": "No stroke data",
+  "previousStroke": "Previous stroke",
+  "nextStroke": "Next stroke",
+  "play": "Play",
+  "pause": "Pause",
+  "replay": "Replay",
+  "speed": "Speed",
+  "loadingComponents": "Loading components…",
+  "tapComponents": "Tap components to find kanji",
+  "strokesAny": "any",
+  "strokesFilter": "Strokes: {value}",
+  "@strokesFilter": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pickComponents": "Pick components",
+  "pickComponentsHint": "Select the shapes a kanji contains",
+  "noKanjiMatch": "No kanji match",
+  "copyAllText": "Copy all as text",
+  "words": "Words",
+  "remove": "Remove",
+  "noFavoriteWords": "No favorite words",
+  "favoriteWordHint": "Tap the star on a word to save it",
+  "noFavoriteKanji": "No favorite kanji",
+  "favoriteKanjiHint": "Tap the star on a kanji to save it",
+  "clipboardEmpty": "Clipboard is empty",
+  "pasteOrType": "Paste or type Japanese text",
+  "paste": "Paste",
+  "readAction": "Read",
+  "edit": "Edit",
+  "noMatch": "No match",
+  "copy": "Copy",
+  "copyWordValue": "Copy word: {value}",
+  "@copyWordValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "copyReadingValue": "Copy reading: {value}",
+  "@copyReadingValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "fullEntry": "Full entry",
+  "close": "Close",
+  "textTitle": "Text",
+  "undoStroke": "Undo stroke",
+  "clearDrawing": "Clear drawing",
+  "handwritingMissing": "Handwriting data is missing. Rebuild the dictionary.",
+  "drawHint": "Draw a character; candidates appear after each stroke",
+  "handwritingCanvas": "Handwriting canvas",
+  "filterAll": "All",
+  "allLevels": "All levels",
+  "addFavorite": "Add to favorites",
+  "removeFavorite": "Remove from favorites",
+  "noExamples": "No example sentences for this word yet.",
+  "showFewer": "Show fewer",
+  "copySentenceHint": "Copy sentence (long press: translation)",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeSystemHint": "Follows the device, live",
+  "themeLight": "Light",
+  "themeLightHint": "Bright surfaces",
+  "themeDark": "Dark",
+  "themeDarkHint": "Dark grey surfaces",
+  "themeOled": "OLED",
+  "themeOledHint": "Pure black, saves battery on OLED screens",
+  "interfaceLanguage": "Interface language",
+  "interfaceLanguageNote": "Menus, buttons and messages. Meanings are set separately below.",
+  "meaningLanguage": "Meaning language",
+  "meaningLanguageNote": "Each selected language gets its own line (English, Deutsch, Русский). Words without it fall back to English. Kanji meanings are always English (KANJIDIC2 has no Russian).",
+  "glossEnHint": "English meanings",
+  "glossDeHint": "German meanings",
+  "glossRuHint": "Russian meanings",
+  "showReadings": "Show readings in examples",
+  "showReadingsHint": "Kana line under each example sentence",
+  "dataHeader": "Data",
+  "reinstallData": "Reinstall dictionary data",
+  "reinstallDataHint": "Copies the dictionary again. History and favorites are kept.",
+  "reinstallQuestion": "Reinstall dictionary data?",
+  "reinstallBody": "This takes a moment. History and favorites are kept.",
+  "cancel": "Cancel",
+  "reinstall": "Reinstall",
+  "about": "About",
+  "aboutTile": "About & data licences",
+  "aboutHeadline": "Jibiki – offline Japanese dictionary",
+  "aboutVersion": "Version {app} (build {build})\nDictionary data {data}",
+  "@aboutVersion": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      },
+      "data": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutVersionLoading": "Version …\n",
+  "aboutJmdict": "Japanese and English dictionary data from the JMdict project, © the Electronic Dictionary Research and Development Group (EDRDG), used under the EDRDG licence (CC BY-SA 4.0). The German and Russian translations in JMdict are under separate copyright held by their compilers. https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project https://www.edrdg.org/edrdg/licence.html",
+  "aboutKanjidic": "Kanji data from KANJIDIC2, © EDRDG, used under the EDRDG licence (CC BY-SA 4.0). https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+  "aboutRadk": "Kanji component (radical) decomposition data from the RADKFILE and KRADFILE files, © EDRDG, used under the EDRDG licence (CC BY-SA 4.0). https://www.edrdg.org/krad/kradinf.html",
+  "aboutKanjivg": "Stroke data from KanjiVG, © Ulrich Apel, licensed under CC BY-SA 3.0. https://kanjivg.tagaini.net",
+  "aboutJlptHeader": "JLPT levels",
+  "aboutJlpt": "The N5-N1 levels are unofficial community lists: the JLPT has published no official vocabulary or kanji lists since 2010, so a level is an estimate. Lists by Jonathan Waller, https://www.tanos.co.uk/jlpt, licensed under Creative Commons Attribution (CC BY); matched to JMdict entries by written form and reading. KANJIDIC2's own JLPT field uses the pre-2010 four-level scale and is not used.",
+  "aboutTatoeba": "Example sentences, their translations and Japanese readings come from the Tatoeba Project (https://tatoeba.org), contributed by the Tatoeba community and licensed under Creative Commons Attribution 2.0 France (CC BY 2.0 FR; some sentences CC0). Sentences are linked to dictionary entries with Tatoeba's JMdict word indices.",
+  "aboutConversionHeader": "Conversion",
+  "aboutConversion": "JMdict and KANJIDIC2 were converted to JSON by the jmdict-simplified project (https://github.com/scriptin/jmdict-simplified).",
+  "aboutLicenceHeader": "Licence of this data",
+  "aboutLicence": "The dictionary database bundled in this app is a derivative of the above works and is shared under CC BY-SA terms (the German and Russian translations: see JMdict above).",
+  "aboutIconsHeader": "App icons",
+  "aboutIcons": "The app icons are the author's own work.",
+  "aboutFontsHeader": "Fonts",
+  "aboutFonts": "Manrope and Noto Sans JP, both licensed under the SIL Open Font License 1.1. The full texts are under Open-source licences.",
+  "aboutSoftwareHeader": "Software",
+  "licences": "Open-source licences",
+  "noSpace": "Not enough free space",
+  "installFailed": "Could not install the dictionary",
+  "noSpaceHint": "The dictionary needs about 250 MB. Free some space, then try again.",
+  "installFailedHint": "Try again. If it keeps failing, reinstall the app. Details are in jibiki.log.\n\n{error}",
+  "@installFailedHint": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "preparing": "Preparing dictionary…",
+  "preparingPercent": "Preparing dictionary… {percent}%",
+  "@preparingPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "preparingHint": "Only needed on first launch and after updates.",
+  "strokes": "{n, plural, one{{n} stroke} other{{n} strokes}}",
+  "@strokes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "kanjiCount": "{n, plural, one{{n} kanji} other{{n} kanji}}",
+  "@kanjiCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "kanjiCountFirst": "{n, plural, one{{n} kanji} other{{n} kanji}} (first {shown})",
+  "@kanjiCountFirst": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "shown": {
+        "type": "int"
+      }
+    }
+  },
+  "copiedFavorites": "{n, plural, =0{Nothing to copy} one{Copied {n} favorite} other{Copied {n} favorites}}",
+  "@copiedFavorites": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "showAllExamples": "{n, plural, one{Show {n} example} other{Show all {n} examples}}",
+  "@showAllExamples": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deinfTeForm": "te-form",
+  "deinfPast": "past",
+  "deinfVolitional": "volitional",
+  "deinfImperative": "imperative",
+  "deinfConditionalBa": "conditional (ば)",
+  "deinfPotential": "potential",
+  "deinfPassive": "passive",
+  "deinfCausative": "causative",
+  "deinfCausativePassive": "causative-passive",
+  "deinfPassivePotential": "passive/potential",
+  "deinfPotentialColloquial": "potential (colloquial)",
+  "deinfNegativeClassical": "negative (classical)",
+  "deinfNounSuru": "noun + する",
+  "deinfNegative": "negative",
+  "deinfAdverbial": "adverbial",
+  "deinfConditionalTara": "conditional (たら)",
+  "deinfNounForm": "noun form",
+  "deinfWantTo": "want to",
+  "deinfWithoutDoing": "without doing",
+  "deinfNegativeArchaic": "negative (archaic)",
+  "deinfTari": "tari",
+  "deinfConditionalNara": "conditional (なら)",
+  "deinfPolitePastNegative": "polite past negative",
+  "deinfPolitePast": "polite past",
+  "deinfPoliteNegative": "polite negative",
+  "deinfPoliteVolitional": "polite volitional",
+  "deinfPoliteTeForm": "polite te-form",
+  "deinfPolite": "polite",
+  "deinfWhileDoing": "while doing",
+  "deinfProgressive": "progressive",
+  "deinfProgressiveContracted": "progressive (contracted)",
+  "deinfPreparation": "preparation",
+  "deinfCompletion": "completion",
+  "deinfPreparationContracted": "preparation (contracted)",
+  "deinfCompletionContracted": "completion (contracted)",
+  "deinfStem": "stem",
+  "posN": "noun",
+  "posNAdv": "adverbial noun",
+  "posNTime": "temporal noun",
+  "posNPref": "noun used as a prefix",
+  "posNSuf": "noun used as a suffix",
+  "posNProper": "proper noun",
+  "posPronoun": "pronoun",
+  "posAdjI": "i-adjective",
+  "posAdjIx": "i-adjective (いい/よい)",
+  "posAdjNa": "na-adjective",
+  "posAdjNo": "noun taking の",
+  "posAdjPn": "pre-noun adjectival",
+  "posAdjT": "taru-adjective",
+  "posAdjF": "noun or verb used attributively",
+  "posAdv": "adverb",
+  "posAdvTo": "adverb taking と",
+  "posAux": "auxiliary",
+  "posAuxV": "auxiliary verb",
+  "posAuxAdj": "auxiliary adjective",
+  "posConj": "conjunction",
+  "posCopula": "copula",
+  "posCounter": "counter",
+  "posExp": "expression",
+  "posInt": "interjection",
+  "posNum": "numeral",
+  "posPref": "prefix",
+  "posSuf": "suffix",
+  "posPrt": "particle",
+  "posUnc": "unclassified",
+  "posV1": "ichidan verb",
+  "posV1S": "ichidan verb (くれる type)",
+  "posV5Aru": "godan verb (ある type)",
+  "posV5B": "godan verb in ぶ",
+  "posV5G": "godan verb in ぐ",
+  "posV5K": "godan verb in く",
+  "posV5KS": "godan verb (行く type)",
+  "posV5M": "godan verb in む",
+  "posV5N": "godan verb in ぬ",
+  "posV5R": "godan verb in る",
+  "posV5RI": "godan verb in る (irregular)",
+  "posV5S": "godan verb in す",
+  "posV5T": "godan verb in つ",
+  "posV5U": "godan verb in う",
+  "posV5US": "godan verb in う (special)",
+  "posVk": "irregular verb 来る",
+  "posVs": "takes する",
+  "posVsI": "する verb",
+  "posVsS": "する verb (special)",
+  "posVsC": "す verb, precursor of する",
+  "posVz": "ずる verb",
+  "posVi": "intransitive verb",
+  "posVt": "transitive verb"
+}
