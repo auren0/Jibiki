@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Jibiki
+Comment=Offline Japanese dictionary
+Exec=jibiki
+Icon=jibiki
+Terminal=false
+Categories=Education;Languages;Dictionary;
+StartupWMClass=io.github.auren0.jibiki

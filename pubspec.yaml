@@ -1,0 +1,43 @@
+name: jibiki
+description: "Jibiki - offline Japanese dictionary."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  fluentui_system_icons: ^1.1.273
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  kana_kit: ^2.1.1
+  material_ui: ^1.14.0
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  sqlite3: ^3.9.3
+  sqlite3_flutter_libs: ^0.6.0+eol
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  assets:
+    - pubspec.yaml
+    - assets/db/version.txt
+    - assets/db_parts/
+    - assets/fonts/OFL-Manrope.txt
+    - assets/fonts/OFL-NotoSansJP.txt
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
+    - family: NotoSansJP
+      fonts:
+        - asset: assets/fonts/NotoSansJP.ttf
+  uses-material-design: true

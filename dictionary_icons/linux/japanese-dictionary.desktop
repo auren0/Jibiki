@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Japanese Dictionary
+Comment=Offline Japanese dictionary
+Exec=japanese-dictionary
+Icon=japanese-dictionary
+Terminal=false
+Categories=Education;Languages;Dictionary;
