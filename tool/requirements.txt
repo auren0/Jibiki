@@ -1,0 +1,3 @@
+# build_db.py, examples.py and split_db.py use only the Python standard library.
+# Optional, only for tool/subset_fonts.py (rebuilding assets/fonts):
+#   pip install fonttools
