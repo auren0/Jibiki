@@ -9,8 +9,8 @@
 ## Apply with the gh CLI
 After `gh auth login`, from the project root (PowerShell):
 
-    gh repo edit auren0/jibiki --description "Offline Japanese dictionary and kanji reader for Android, Windows and Linux - JMdict, stroke-order animation, handwriting and radical search, JLPT levels, example sentences. Built with Flutter."
-    gh repo edit auren0/jibiki --add-topic "japanese,japanese-dictionary,dictionary,kanji,jlpt,jmdict,kanjidic,kanjivg,stroke-order,handwriting-recognition,japanese-learning,language-learning,offline,offline-first,flutter,dart,android,windows,linux,anki"
+    gh repo edit auren0/Jibiki --description "Offline Japanese dictionary and kanji reader for Android, Windows and Linux - JMdict, stroke-order animation, handwriting and radical search, JLPT levels, example sentences. Built with Flutter."
+    gh repo edit auren0/Jibiki --add-topic "japanese,japanese-dictionary,dictionary,kanji,jlpt,jmdict,kanjidic,kanjivg,stroke-order,handwriting-recognition,japanese-learning,language-learning,offline,offline-first,flutter,dart,android,windows,linux,anki"
 
 Without gh: on the repository page, click the gear next to "About" and paste both.
 

@@ -38,7 +38,7 @@ Offline Japanese dictionary and kanji reader.
 
 ## Download
 
-Builds will appear on the [Releases](https://github.com/auren0/jibiki/releases) page. Coming soon.
+Builds will appear on the [Releases](https://github.com/auren0/Jibiki/releases) page. Coming soon.
 
 ## Build from source
 
@@ -51,8 +51,8 @@ You need:
 
 Clone, then build the dictionary database once. This downloads the source data and writes `assets/db` and `assets/db_parts`.
 
-    git clone https://github.com/auren0/jibiki.git
-    cd jibiki
+    git clone https://github.com/auren0/Jibiki.git
+    cd Jibiki
     powershell -ExecutionPolicy Bypass -File tool/setup.ps1   # Windows
     sh tool/setup.sh                                          # Linux
 

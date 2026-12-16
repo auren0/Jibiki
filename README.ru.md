@@ -38,7 +38,7 @@
 
 ## Скачать
 
-Сборки появятся на странице [Releases](https://github.com/auren0/jibiki/releases). Скоро.
+Сборки появятся на странице [Releases](https://github.com/auren0/Jibiki/releases). Скоро.
 
 ## Сборка из исходников
 
@@ -51,8 +51,8 @@
 
 Клонируйте репозиторий и один раз соберите базу словаря. Скрипт скачает исходные данные и создаст `assets/db` и `assets/db_parts`.
 
-    git clone https://github.com/auren0/jibiki.git
-    cd jibiki
+    git clone https://github.com/auren0/Jibiki.git
+    cd Jibiki
     powershell -ExecutionPolicy Bypass -File tool/setup.ps1   # Windows
     sh tool/setup.sh                                          # Linux
 
