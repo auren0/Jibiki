@@ -44,7 +44,9 @@ Needs Inno Setup 6.
 
 Output in `dist/`: portable zip and `jibiki-X.Y.Z-setup.exe` (per-user, no admin, into `%LOCALAPPDATA%\Programs\Jibiki`). Installer only, after the script has staged `dist/Jibiki`:
 
-    & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" /DAppVersion=X.Y.Z tool\installer\jibiki.iss
+    & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" tool\installer\jibiki.iss
+
+The installer takes its version from the staged `jibiki.exe` (override with `/DAppVersion=X.Y.Z`).
 
 Uninstall keeps user data in `%APPDATA%\Jibiki\Jibiki` (history, favorites, settings, log, and the dictionary copy). Delete that folder to remove everything. The portable zip uses the same data folder. The binaries are not code-signed, so SmartScreen may warn.
 

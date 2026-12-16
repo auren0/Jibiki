@@ -1,10 +1,13 @@
 ; Per-user installer (no admin). Build with tool\installer\package_windows.ps1.
-#ifndef AppVersion
-  #define AppVersion "0.0.0"
-#endif
 #ifndef SourceDir
   #define SourceDir "..\..\dist\Jibiki"
 #endif
+; Without /DAppVersion, take it from the staged exe ("X.Y.Z+N" -> X.Y.Z).
+#ifndef AppVersion
+  #define ExeVersion GetStringFileInfo(SourceDir + "\jibiki.exe", "ProductVersion")
+  #define AppVersion Copy(ExeVersion, 1, Pos("+", ExeVersion + "+") - 1)
+#endif
+#pragma message "AppVersion " + AppVersion
 
 [Setup]
 ; Never change AppId: upgrades and uninstall depend on it.
