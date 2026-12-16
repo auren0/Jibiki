@@ -1,10 +1,10 @@
-[English](README.md) | **Русский**
-
 <div align="center">
 
 <img src="docs/icon.png" width="128" alt="Значок Jibiki">
 
 # Jibiki
+
+[English](README.md) | **Русский**
 
 Офлайн-словарь японского языка и справочник кандзи.
 

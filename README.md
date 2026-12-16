@@ -1,10 +1,10 @@
-**English** | [Русский](README.ru.md)
-
 <div align="center">
 
 <img src="docs/icon.png" width="128" alt="Jibiki icon">
 
 # Jibiki
+
+**English** | [Русский](README.ru.md)
 
 Offline Japanese dictionary and kanji reader.
 
