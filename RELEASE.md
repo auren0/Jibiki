@@ -42,7 +42,7 @@ Needs Inno Setup 6.
 
     powershell -ExecutionPolicy Bypass -File tool/installer/package_windows.ps1
 
-Output in `dist/`: portable zip and `jibiki-X.Y.Z-setup.exe` (per-user, no admin, into `%LOCALAPPDATA%\Programs\Jibiki`). Installer only, after the script has staged `dist/Jibiki`:
+Output in `dist/`: portable zip and `Jibiki-Setup.exe` (per-user, no admin, into `%LOCALAPPDATA%\Programs\Jibiki`). Installer only, after the script has staged `dist/Jibiki`:
 
     & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" tool\installer\jibiki.iss
 
